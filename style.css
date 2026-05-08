@@ -1,0 +1,24 @@
+/* Universal Selector */
+*{
+    background-color: rgb(255, 181, 9);
+}
+
+/* Selector Element  */
+
+h1, h2 {
+    color: white;
+    background-color: black;
+}
+
+/* ID Selector */
+#list2 {
+    color: red;
+    
+}
+
+/* Class Selector */
+
+.style {
+    /* color: rgb(12, 227, 126); */
+    background-color: aquamarine;
+}
